@@ -1,0 +1,11 @@
+[package]
+name = "gridr-consumer-example"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# Pure-Rust usage of gridr: default features (pyo3/numpy, the `pyapi` module)
+# are disabled, so only `gridr::core` is pulled in and no Python installation
+# is required to build.
+# Using hardcoded paths while it's not on git:
+gridr = { path = "D:/DuCode/gridr/rust/gridr", default-features = false }
